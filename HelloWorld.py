@@ -1,5 +1,0 @@
-print("Hello")
-print("My name is")
-print("Kaka Viangi")
-print("I am from")
-print("Indonesia")
